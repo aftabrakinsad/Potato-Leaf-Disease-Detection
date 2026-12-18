@@ -10,8 +10,8 @@ Research Work: Potato Leaf Disease Detection.
     <td>Mir Maruf Ahamed, Rakin Sad Aftab, Sultanul Arifieen Hamim, Md. Abdullah-Al-Jubair, and Dip Nandi</td>
   </tr>
   <tr>
-    <th>Corresponding Email</th>
-    <td>rakinsadaftab@gmail.com</td>
+    <th>Corresponding Author</th>
+    <td><a href="https://github.com/aftabrakinsad">Contact via GitHub</a></td>
   </tr>
   <tr>
     <th>Publisher</th>
